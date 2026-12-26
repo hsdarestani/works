@@ -1,6 +1,6 @@
 {
   "project_id": 201,
-  "generated_at": "2026-12-25T12:10:43.315Z",
+  "generated_at": "2026-12-26T11:39:41.542Z",
   "settings": {
     "locale": "de-DE",
     "timezone": "Europe/Berlin",
@@ -11,196 +11,6 @@
     "target_business": "A+ Esthetic"
   },
   "runs": [
-    {
-      "rank_date": "2026-08-26",
-      "checked_at": "2026-08-26T04:54:49.028Z",
-      "origin": "playwright_incognito_v2",
-      "ok": 4,
-      "not_found": 2,
-      "inconclusive": 4,
-      "blocked": 10,
-      "errors": 0,
-      "details": [
-        {
-          "keyword": "Botox Frankfurt",
-          "source": "gsc",
-          "position": null,
-          "status": "blocked",
-          "page_start": 0,
-          "blocked": true,
-          "url": "https://www.google.com/sorry/index?continue=https://www.google.de/search%3Fq%3DBotox%2BFrankfurt%26hl%3Dde%26gl%3Dde%26pws%3D0%26filter%3D0%26sei%3DmXGOasz8BrTZ5NoP9r7ogAk&hl=de&q=EgQoTHX2GJnjudQGIjD1A2NDfFUG_fvB1IEq3rNqzv7VnvnLKi27RklAxyojlCrWitbYQ2v4jlXWEM5tq8kyAVJaAUM",
-          "excerpt": "uber diese seite unsere systeme haben ungewohnlichen datenverkehr aus ihrem computernetzwerk festgestellt. diese seite uberpruft, ob die anfragen wirklich von ihnen und nicht von einem robot gesendet werden. warum? ip-adresse: 40.76.117.246 uhrzeit: 2026-08-26t04:54:49z url: https://www.google.de/search?q=botox+frankfurt&hl=de&gl=de&pws=0&filter=0&sei=mxgoasz8brtz5nop9r7ogak"
-        },
-        {
-          "keyword": "Botox Frankfurt",
-          "source": "maps",
-          "position": 21,
-          "status": "ok",
-          "matched_text": "A+ Esthetic / Zentrum für Ästhetik · A+ Esthetic / Zentrum für Ästhetik · 5,0",
-          "results_seen": 60
-        },
-        {
-          "keyword": "Masseter Frankfurt",
-          "source": "gsc",
-          "position": null,
-          "status": "blocked",
-          "page_start": 0,
-          "blocked": true,
-          "url": "https://www.google.com/sorry/index?continue=https://www.google.de/search%3Fq%3DMasseter%2BFrankfurt%26hl%3Dde%26gl%3Dde%26pws%3D0%26filter%3D0%26sei%3Dp3GOasOvNJGsiLMPpJzF4Aw&hl=de&q=EgQoTHX2GKjjudQGIjDlKZkjKJp3e0A4Poue0jOdydC4Irq2LsSbJUP9z7Pzezr-4R4MTUUyMsuqMkQGHOAyAVJaAUM",
-          "excerpt": "uber diese seite unsere systeme haben ungewohnlichen datenverkehr aus ihrem computernetzwerk festgestellt. diese seite uberpruft, ob die anfragen wirklich von ihnen und nicht von einem robot gesendet werden. warum? ip-adresse: 40.76.117.246 uhrzeit: 2026-08-26t04:55:04z url: https://www.google.de/search?q=masseter+frankfurt&hl=de&gl=de&pws=0&filter=0&sei=p3goasovnjgsilmppjzf4aw"
-        },
-        {
-          "keyword": "Masseter Frankfurt",
-          "source": "maps",
-          "position": 16,
-          "status": "ok",
-          "matched_text": "A+ Esthetic / Zentrum für Ästhetik · A+ Esthetic / Zentrum für Ästhetik · 5,0",
-          "results_seen": 37
-        },
-        {
-          "keyword": "Vitamin Infusion Frankfurt",
-          "source": "gsc",
-          "position": null,
-          "status": "blocked",
-          "page_start": 0,
-          "blocked": true,
-          "url": "https://www.google.com/sorry/index?continue=https://www.google.de/search%3Fq%3DVitamin%2BInfusion%2BFrankfurt%26hl%3Dde%26gl%3Dde%26pws%3D0%26filter%3D0%26sei%3DtXGOatvMJcHd5NoPiKO76AE&hl=de&q=EgQoTHX2GLXjudQGIjD5vjwVqrOlccP9NidSZ1MW0eRguFCMLVGQP7U_Hanm20IcEJibWPZ6Zk3_z23MYsQyAVJaAUM",
-          "excerpt": "uber diese seite unsere systeme haben ungewohnlichen datenverkehr aus ihrem computernetzwerk festgestellt. diese seite uberpruft, ob die anfragen wirklich von ihnen und nicht von einem robot gesendet werden. warum? ip-adresse: 40.76.117.246 uhrzeit: 2026-08-26t04:55:18z url: https://www.google.de/search?q=vitamin+infusion+frankfurt&hl=de&gl=de&pws=0&filter=0&sei=txgoatvmjchd5nopiko76ae"
-        },
-        {
-          "keyword": "Vitamin Infusion Frankfurt",
-          "source": "maps",
-          "position": null,
-          "status": "inconclusive",
-          "results_seen": 7,
-          "reason": "Too few Maps results loaded to assert not_found safely"
-        },
-        {
-          "keyword": "Filler Frankfurt",
-          "source": "gsc",
-          "position": null,
-          "status": "blocked",
-          "page_start": 0,
-          "blocked": true,
-          "url": "https://www.google.com/sorry/index?continue=https://www.google.de/search%3Fq%3DFiller%2BFrankfurt%26hl%3Dde%26gl%3Dde%26pws%3D0%26filter%3D0%26sei%3DvnGOavqzCdyi5NoPwr7P8Qs&hl=de&q=EgQoTHX2GL7judQGIjCQhSFbbSXBlHx8079JDGBjy9qTGYAN4xkgSdz9u50CHigSehufHDijlIxJB_BGUOcyAVJaAUM",
-          "excerpt": "uber diese seite unsere systeme haben ungewohnlichen datenverkehr aus ihrem computernetzwerk festgestellt. diese seite uberpruft, ob die anfragen wirklich von ihnen und nicht von einem robot gesendet werden. warum? ip-adresse: 40.76.117.246 uhrzeit: 2026-08-26t04:55:26z url: https://www.google.de/search?q=filler+frankfurt&hl=de&gl=de&pws=0&filter=0&sei=vngoavqzcdyi5nopwr7p8qs"
-        },
-        {
-          "keyword": "Filler Frankfurt",
-          "source": "maps",
-          "position": null,
-          "status": "inconclusive",
-          "results_seen": 21,
-          "reason": "Too few Maps results loaded to assert not_found safely"
-        },
-        {
-          "keyword": "Fett weg Spritze Frankfurt",
-          "source": "gsc",
-          "position": null,
-          "status": "blocked",
-          "page_start": 0,
-          "blocked": true,
-          "url": "https://www.google.com/sorry/index?continue=https://www.google.de/search%3Fq%3DFett%2Bweg%2BSpritze%2BFrankfurt%26hl%3Dde%26gl%3Dde%26pws%3D0%26filter%3D0%26sei%3DyXGOara-H9rn5NoPvbHKoAE&hl=de&q=EgQoTHX2GMnjudQGIjDEzz55a-JRs6J_6qf0jKU01OuzcYFDaXe9v9NM839rcsB22Sl-GGsomPVxCO6zCBUyAVJaAUM",
-          "excerpt": "uber diese seite unsere systeme haben ungewohnlichen datenverkehr aus ihrem computernetzwerk festgestellt. diese seite uberpruft, ob die anfragen wirklich von ihnen und nicht von einem robot gesendet werden. warum? ip-adresse: 40.76.117.246 uhrzeit: 2026-08-26t04:55:37z url: https://www.google.de/search?q=fett+weg+spritze+frankfurt&hl=de&gl=de&pws=0&filter=0&sei=yxgoara-h9rn5nopvbhkoae"
-        },
-        {
-          "keyword": "Fett weg Spritze Frankfurt",
-          "source": "maps",
-          "position": 19,
-          "status": "ok",
-          "matched_text": "A+ Esthetic / Zentrum für Ästhetik · A+ Esthetic / Zentrum für Ästhetik · 5,0",
-          "results_seen": 57
-        },
-        {
-          "keyword": "Skinbooster Frankfurt",
-          "source": "gsc",
-          "position": null,
-          "status": "blocked",
-          "page_start": 0,
-          "blocked": true,
-          "url": "https://www.google.com/sorry/index?continue=https://www.google.de/search%3Fq%3DSkinbooster%2BFrankfurt%26hl%3Dde%26gl%3Dde%26pws%3D0%26filter%3D0%26sei%3D2XGOaoHCLoWx5NoPyovpyAc&hl=de&q=EgQoTHX2GNnjudQGIjAF1SUcQ68SgpIFsw7hMLayPQ4jSigj2nG5mdhZiKAU0at61YU8_PHkd-3pHMSTXncyAVJaAUM",
-          "excerpt": "uber diese seite unsere systeme haben ungewohnlichen datenverkehr aus ihrem computernetzwerk festgestellt. diese seite uberpruft, ob die anfragen wirklich von ihnen und nicht von einem robot gesendet werden. warum? ip-adresse: 40.76.117.246 uhrzeit: 2026-08-26t04:55:54z url: https://www.google.de/search?q=skinbooster+frankfurt&hl=de&gl=de&pws=0&filter=0&sei=2xgoaohclowx5nopyovpyac"
-        },
-        {
-          "keyword": "Skinbooster Frankfurt",
-          "source": "maps",
-          "position": null,
-          "status": "inconclusive",
-          "results_seen": 8,
-          "reason": "Too few Maps results loaded to assert not_found safely"
-        },
-        {
-          "keyword": "Haarentfernung Frankfurt",
-          "source": "gsc",
-          "position": null,
-          "status": "blocked",
-          "page_start": 0,
-          "blocked": true,
-          "url": "https://www.google.com/sorry/index?continue=https://www.google.de/search%3Fq%3DHaarentfernung%2BFrankfurt%26hl%3Dde%26gl%3Dde%26pws%3D0%26filter%3D0%26sei%3D4nGOaqj6D8Og5NoP5OPK4Qc&hl=de&q=EgQoTHX2GOLjudQGIjBxXt_cExcdYIhsvr2A901UGiNcYkPJhmVkPhDnKskkM0lfSeAmCysa2qv19xa95kkyAVJaAUM",
-          "excerpt": "uber diese seite unsere systeme haben ungewohnlichen datenverkehr aus ihrem computernetzwerk festgestellt. diese seite uberpruft, ob die anfragen wirklich von ihnen und nicht von einem robot gesendet werden. warum? ip-adresse: 40.76.117.246 uhrzeit: 2026-08-26t04:56:02z url: https://www.google.de/search?q=haarentfernung+frankfurt&hl=de&gl=de&pws=0&filter=0&sei=4ngoaqj6d8og5nop5opk4qc"
-        },
-        {
-          "keyword": "Haarentfernung Frankfurt",
-          "source": "maps",
-          "position": null,
-          "status": "not_found",
-          "results_seen": 60
-        },
-        {
-          "keyword": "Dauerhafte Haarentfernung Frankfurt",
-          "source": "gsc",
-          "position": null,
-          "status": "blocked",
-          "page_start": 0,
-          "blocked": true,
-          "url": "https://www.google.com/sorry/index?continue=https://www.google.de/search%3Fq%3DDauerhafte%2BHaarentfernung%2BFrankfurt%26hl%3Dde%26gl%3Dde%26pws%3D0%26filter%3D0%26sei%3D8HGOati-Ksuw5NoP5pyiUA&hl=de&q=EgQoTHX2GPDjudQGIjAdCzBlRVVboOOAQFRnj0j7l8dPAe17629h7j7JzfesX4SfIzv923HyvsiTCZ6edFUyAVJaAUM",
-          "excerpt": "uber diese seite unsere systeme haben ungewohnlichen datenverkehr aus ihrem computernetzwerk festgestellt. diese seite uberpruft, ob die anfragen wirklich von ihnen und nicht von einem robot gesendet werden. warum? ip-adresse: 40.76.117.246 uhrzeit: 2026-08-26t04:56:17z url: https://www.google.de/search?q=dauerhafte+haarentfernung+frankfurt&hl=de&gl=de&pws=0&filter=0&sei=8hgoati-ksuw5nop5pyiua"
-        },
-        {
-          "keyword": "Dauerhafte Haarentfernung Frankfurt",
-          "source": "maps",
-          "position": null,
-          "status": "not_found",
-          "results_seen": 60
-        },
-        {
-          "keyword": "PRP Behandlung Frankfurt",
-          "source": "gsc",
-          "position": null,
-          "status": "blocked",
-          "page_start": 0,
-          "blocked": true,
-          "url": "https://www.google.com/sorry/index?continue=https://www.google.de/search%3Fq%3DPRP%2BBehandlung%2BFrankfurt%26hl%3Dde%26gl%3Dde%26pws%3D0%26filter%3D0%26sei%3D_3GOavXxAdrn5NoPvbHKoAE&hl=de&q=EgQoTHX2GP_judQGIjB-kfY103jIAMoBwr1SYQD1UqXpuEm-_W9bKu43CQ1BCgsxA0QmBI1-pPDNRMOqa6UyAVJaAUM",
-          "excerpt": "uber diese seite unsere systeme haben ungewohnlichen datenverkehr aus ihrem computernetzwerk festgestellt. diese seite uberpruft, ob die anfragen wirklich von ihnen und nicht von einem robot gesendet werden. warum? ip-adresse: 40.76.117.246 uhrzeit: 2026-08-26t04:56:31z url: https://www.google.de/search?q=prp+behandlung+frankfurt&hl=de&gl=de&pws=0&filter=0&sei=_3goavxxadrn5nopvbhkoae"
-        },
-        {
-          "keyword": "PRP Behandlung Frankfurt",
-          "source": "maps",
-          "position": null,
-          "status": "inconclusive",
-          "results_seen": 16,
-          "reason": "Too few Maps results loaded to assert not_found safely"
-        },
-        {
-          "keyword": "Masseter Botox Frankfurt",
-          "source": "gsc",
-          "position": null,
-          "status": "blocked",
-          "page_start": 0,
-          "blocked": true,
-          "url": "https://www.google.com/sorry/index?continue=https://www.google.de/search%3Fq%3DMasseter%2BBotox%2BFrankfurt%26hl%3Dde%26gl%3Dde%26pws%3D0%26filter%3D0%26sei%3DCHKOar-gGt3R5NoPgvKcyAg&hl=de&q=EgQoTHX2GIjkudQGIjCbwsMWOnyHzEm3idLYGzLWlE9OY3Mw3f57XicWN7DM92l7r-VCS7Y73dTNJEEPmvMyAVJaAUM",
-          "excerpt": "uber diese seite unsere systeme haben ungewohnlichen datenverkehr aus ihrem computernetzwerk festgestellt. diese seite uberpruft, ob die anfragen wirklich von ihnen und nicht von einem robot gesendet werden. warum? ip-adresse: 40.76.117.246 uhrzeit: 2026-08-26t04:56:40z url: https://www.google.de/search?q=masseter+botox+frankfurt&hl=de&gl=de&pws=0&filter=0&sei=chkoar-ggt3r5nopgvkcyag"
-        },
-        {
-          "keyword": "Masseter Botox Frankfurt",
-          "source": "maps",
-          "position": 17,
-          "status": "ok",
-          "matched_text": "A+ Esthetic / Zentrum für Ästhetik · A+ Esthetic / Zentrum für Ästhetik · 5,0",
-          "results_seen": 35
-        }
-      ]
-    },
     {
       "rank_date": "2026-08-27",
       "checked_at": "2026-08-27T15:14:38.070Z",
@@ -22818,6 +22628,196 @@
           "results_seen": 33
         }
       ]
+    },
+    {
+      "rank_date": "2026-12-26",
+      "checked_at": "2026-12-26T11:39:41.542Z",
+      "origin": "playwright_incognito_v2",
+      "ok": 5,
+      "not_found": 2,
+      "inconclusive": 3,
+      "blocked": 10,
+      "errors": 0,
+      "details": [
+        {
+          "keyword": "Botox Frankfurt",
+          "source": "gsc",
+          "position": null,
+          "status": "blocked",
+          "page_start": 0,
+          "blocked": true,
+          "url": "https://www.google.com/sorry/index?continue=https://www.google.de/search%3Fq%3DBotox%2BFrankfurt%26hl%3Dde%26gl%3Dde%26pws%3D0%26filter%3D0%26sei%3Dfacva8-YKsKsqtsP-YiFYQ&hl=de&q=EgQofJsgGP3OvtkGIjB5n752mjFWzLYLbQiNTkenJ6NcOSCSbCtRoqDKI-5XV_uG73UXd7oTDURkySoPzjsyAVJaAUNgps-Lhref05Rk",
+          "excerpt": "uber diese seite unsere systeme haben ungewohnlichen datenverkehr aus ihrem computernetzwerk festgestellt. diese seite uberpruft, ob die anfragen wirklich von ihnen und nicht von einem robot gesendet werden. warum? ip-adresse: 40.124.155.32 uhrzeit: 2026-12-26t11:39:42z url: https://www.google.de/search?q=botox+frankfurt&hl=de&gl=de&pws=0&filter=0&sei=facva8-yksksqtsp-yifyq"
+        },
+        {
+          "keyword": "Botox Frankfurt",
+          "source": "maps",
+          "position": 22,
+          "status": "ok",
+          "matched_text": "A+ Esthetic / Zentrum für Ästhetik · A+ Esthetic / Zentrum für Ästhetik · 5,0",
+          "results_seen": 60
+        },
+        {
+          "keyword": "Masseter Frankfurt",
+          "source": "gsc",
+          "position": null,
+          "status": "blocked",
+          "page_start": 0,
+          "blocked": true,
+          "url": "https://www.google.com/sorry/index?continue=https://www.google.de/search%3Fq%3DMasseter%2BFrankfurt%26hl%3Dde%26gl%3Dde%26pws%3D0%26filter%3D0%26sei%3DjKcva-DbELmzqtsPgdegGQ&hl=de&q=EgQofJsgGIzPvtkGIjDhEqIi_jjMR-PNS9z6ORTfZDERDLLOUYMSLr20-Mz5FvfXLEI2muhYjSsOZgYiANAyAVJaAUNgsI_88oyhhMTMAQ",
+          "excerpt": "uber diese seite unsere systeme haben ungewohnlichen datenverkehr aus ihrem computernetzwerk festgestellt. diese seite uberpruft, ob die anfragen wirklich von ihnen und nicht von einem robot gesendet werden. warum? ip-adresse: 40.124.155.32 uhrzeit: 2026-12-26t11:39:56z url: https://www.google.de/search?q=masseter+frankfurt&hl=de&gl=de&pws=0&filter=0&sei=jkcva-dbelmzqtspgdeggq"
+        },
+        {
+          "keyword": "Masseter Frankfurt",
+          "source": "maps",
+          "position": 8,
+          "status": "ok",
+          "matched_text": "A+ Esthetic / Zentrum für Ästhetik · A+ Esthetic / Zentrum für Ästhetik · 5,0",
+          "results_seen": 37
+        },
+        {
+          "keyword": "Vitamin Infusion Frankfurt",
+          "source": "gsc",
+          "position": null,
+          "status": "blocked",
+          "page_start": 0,
+          "blocked": true,
+          "url": "https://www.google.com/sorry/index?continue=https://www.google.de/search%3Fq%3DVitamin%2BInfusion%2BFrankfurt%26hl%3Dde%26gl%3Dde%26pws%3D0%26filter%3D0%26sei%3Dl6cva_LWIuynqtsP_aO9iAE&hl=de&q=EgQofJsgGJfPvtkGIjCPYlyEuSLEL03SIwIg-yBAnyeN7vtqaCqMl7mhR__YGKwJLe0w1EkiA56OBHki-FwyAVJaAUNgqPzA_tuUu-Ur",
+          "excerpt": "uber diese seite unsere systeme haben ungewohnlichen datenverkehr aus ihrem computernetzwerk festgestellt. diese seite uberpruft, ob die anfragen wirklich von ihnen und nicht von einem robot gesendet werden. warum? ip-adresse: 40.124.155.32 uhrzeit: 2026-12-26t11:40:07z url: https://www.google.de/search?q=vitamin+infusion+frankfurt&hl=de&gl=de&pws=0&filter=0&sei=l6cva_lwiuynqtsp_ao9iae"
+        },
+        {
+          "keyword": "Vitamin Infusion Frankfurt",
+          "source": "maps",
+          "position": null,
+          "status": "inconclusive",
+          "results_seen": 11,
+          "reason": "Too few Maps results loaded to assert not_found safely"
+        },
+        {
+          "keyword": "Filler Frankfurt",
+          "source": "gsc",
+          "position": null,
+          "status": "blocked",
+          "page_start": 0,
+          "blocked": true,
+          "url": "https://www.google.com/sorry/index?continue=https://www.google.de/search%3Fq%3DFiller%2BFrankfurt%26hl%3Dde%26gl%3Dde%26pws%3D0%26filter%3D0%26sei%3Dn6cva62tPKSsqtsPhrrhsQ0&hl=de&q=EgQofJsgGKDPvtkGIjB7lCtOl6Ln8Ho69SzI1wJUQpxOpD5BY8k5zK9I1LCI9tEp6do2Arv2XlspmcNzRyEyAVJaAUNg7_iX0ICch4cO",
+          "excerpt": "uber diese seite unsere systeme haben ungewohnlichen datenverkehr aus ihrem computernetzwerk festgestellt. diese seite uberpruft, ob die anfragen wirklich von ihnen und nicht von einem robot gesendet werden. warum? ip-adresse: 40.124.155.32 uhrzeit: 2026-12-26t11:40:16z url: https://www.google.de/search?q=filler+frankfurt&hl=de&gl=de&pws=0&filter=0&sei=n6cva62tpkssqtsphrrhsq0"
+        },
+        {
+          "keyword": "Filler Frankfurt",
+          "source": "maps",
+          "position": null,
+          "status": "inconclusive",
+          "results_seen": 23,
+          "reason": "Too few Maps results loaded to assert not_found safely"
+        },
+        {
+          "keyword": "Fett weg Spritze Frankfurt",
+          "source": "gsc",
+          "position": null,
+          "status": "blocked",
+          "page_start": 0,
+          "blocked": true,
+          "url": "https://www.google.com/sorry/index?continue=https://www.google.de/search%3Fq%3DFett%2Bweg%2BSpritze%2BFrankfurt%26hl%3Dde%26gl%3Dde%26pws%3D0%26filter%3D0%26sei%3Dq6cva-SiD_yzmtkPgfyc6QI&hl=de&q=EgQofJsgGKvPvtkGIjAp92oFPcZQ6hoDfJyqxEPvOUHa3PHBZSa4HtWn-4PANKHiVwqco9R-skN31aqZl98yAVJaAUNgqp2DnozK0vdH",
+          "excerpt": "uber diese seite unsere systeme haben ungewohnlichen datenverkehr aus ihrem computernetzwerk festgestellt. diese seite uberpruft, ob die anfragen wirklich von ihnen und nicht von einem robot gesendet werden. warum? ip-adresse: 40.124.155.32 uhrzeit: 2026-12-26t11:40:27z url: https://www.google.de/search?q=fett+weg+spritze+frankfurt&hl=de&gl=de&pws=0&filter=0&sei=q6cva-sid_yzmtkpgfyc6qi"
+        },
+        {
+          "keyword": "Fett weg Spritze Frankfurt",
+          "source": "maps",
+          "position": 13,
+          "status": "ok",
+          "matched_text": "A+ Esthetic / Zentrum für Ästhetik · A+ Esthetic / Zentrum für Ästhetik · 5,0",
+          "results_seen": 55
+        },
+        {
+          "keyword": "Skinbooster Frankfurt",
+          "source": "gsc",
+          "position": null,
+          "status": "blocked",
+          "page_start": 0,
+          "blocked": true,
+          "url": "https://www.google.com/sorry/index?continue=https://www.google.de/search%3Fq%3DSkinbooster%2BFrankfurt%26hl%3Dde%26gl%3Dde%26pws%3D0%26filter%3D0%26sei%3Duqcva5GRH-W5qtsPt-nM0QQ&hl=de&q=EgQofJsgGLrPvtkGIjD5ebkoyOhtOapbbecdZPE2P7dd2FqLD0XZO0UQWTxACiJC5ce-BdD43BXKJYfuWmwyAVJaAUNgpoaeu7nKpuI_",
+          "excerpt": "uber diese seite unsere systeme haben ungewohnlichen datenverkehr aus ihrem computernetzwerk festgestellt. diese seite uberpruft, ob die anfragen wirklich von ihnen und nicht von einem robot gesendet werden. warum? ip-adresse: 40.124.155.32 uhrzeit: 2026-12-26t11:40:43z url: https://www.google.de/search?q=skinbooster+frankfurt&hl=de&gl=de&pws=0&filter=0&sei=uqcva5grh-w5qtspt-nm0qq"
+        },
+        {
+          "keyword": "Skinbooster Frankfurt",
+          "source": "maps",
+          "position": null,
+          "status": "inconclusive",
+          "results_seen": 11,
+          "reason": "Too few Maps results loaded to assert not_found safely"
+        },
+        {
+          "keyword": "Haarentfernung Frankfurt",
+          "source": "gsc",
+          "position": null,
+          "status": "blocked",
+          "page_start": 0,
+          "blocked": true,
+          "url": "https://www.google.com/sorry/index?continue=https://www.google.de/search%3Fq%3DHaarentfernung%2BFrankfurt%26hl%3Dde%26gl%3Dde%26pws%3D0%26filter%3D0%26sei%3Dwqcva4nBO625mtkPluLLIA&hl=de&q=EgQofJsgGMPPvtkGIjDKkK1p3Rs2zU1kw7CQcqK5mpeTXsuBGR-zJWCiyK9tnqFps8rG2V8HfHxuePVU-6gyAVJaAUNgquHSzd-d1cBo",
+          "excerpt": "uber diese seite unsere systeme haben ungewohnlichen datenverkehr aus ihrem computernetzwerk festgestellt. diese seite uberpruft, ob die anfragen wirklich von ihnen und nicht von einem robot gesendet werden. warum? ip-adresse: 40.124.155.32 uhrzeit: 2026-12-26t11:40:51z url: https://www.google.de/search?q=haarentfernung+frankfurt&hl=de&gl=de&pws=0&filter=0&sei=wqcva4nbo625mtkplullia"
+        },
+        {
+          "keyword": "Haarentfernung Frankfurt",
+          "source": "maps",
+          "position": null,
+          "status": "not_found",
+          "results_seen": 60
+        },
+        {
+          "keyword": "Dauerhafte Haarentfernung Frankfurt",
+          "source": "gsc",
+          "position": null,
+          "status": "blocked",
+          "page_start": 0,
+          "blocked": true,
+          "url": "https://www.google.com/sorry/index?continue=https://www.google.de/search%3Fq%3DDauerhafte%2BHaarentfernung%2BFrankfurt%26hl%3Dde%26gl%3Dde%26pws%3D0%26filter%3D0%26sei%3D0acva-zOCLunmtkPjvOvoQU&hl=de&q=EgQofJsgGNHPvtkGIjBXyvi7ElhLdy54rTiQHVdHp8BXQBBIiSCiF-Nqz6CsnjrZkV5B18MwUX8YgEgMjcAyAVJaAUNgpJW2_u2ptd7XAQ",
+          "excerpt": "uber diese seite unsere systeme haben ungewohnlichen datenverkehr aus ihrem computernetzwerk festgestellt. diese seite uberpruft, ob die anfragen wirklich von ihnen und nicht von einem robot gesendet werden. warum? ip-adresse: 40.124.155.32 uhrzeit: 2026-12-26t11:41:05z url: https://www.google.de/search?q=dauerhafte+haarentfernung+frankfurt&hl=de&gl=de&pws=0&filter=0&sei=0acva-zoclunmtkpjvovoqu"
+        },
+        {
+          "keyword": "Dauerhafte Haarentfernung Frankfurt",
+          "source": "maps",
+          "position": null,
+          "status": "not_found",
+          "results_seen": 60
+        },
+        {
+          "keyword": "PRP Behandlung Frankfurt",
+          "source": "gsc",
+          "position": null,
+          "status": "blocked",
+          "page_start": 0,
+          "blocked": true,
+          "url": "https://www.google.com/sorry/index?continue=https://www.google.de/search%3Fq%3DPRP%2BBehandlung%2BFrankfurt%26hl%3Dde%26gl%3Dde%26pws%3D0%26filter%3D0%26sei%3D36cva4LuDNWzqtsP26XYyAQ&hl=de&q=EgQofJsgGN_PvtkGIjBWgfIQ8m12EszZKk3WK9tr_3B5oyafSh7DKwZJbSVWLPOLpD_3gs1zZKnmJTLlC1kyAVJaAUNgqtfTjKyr4Pd4",
+          "excerpt": "uber diese seite unsere systeme haben ungewohnlichen datenverkehr aus ihrem computernetzwerk festgestellt. diese seite uberpruft, ob die anfragen wirklich von ihnen und nicht von einem robot gesendet werden. warum? ip-adresse: 40.124.155.32 uhrzeit: 2026-12-26t11:41:19z url: https://www.google.de/search?q=prp+behandlung+frankfurt&hl=de&gl=de&pws=0&filter=0&sei=36cva4ludnwzqtsp26xyyaq"
+        },
+        {
+          "keyword": "PRP Behandlung Frankfurt",
+          "source": "maps",
+          "position": 25,
+          "status": "ok",
+          "matched_text": "A+ Esthetic / Zentrum für Ästhetik · A+ Esthetic / Zentrum für Ästhetik · 5,0",
+          "results_seen": 26
+        },
+        {
+          "keyword": "Masseter Botox Frankfurt",
+          "source": "gsc",
+          "position": null,
+          "status": "blocked",
+          "page_start": 0,
+          "blocked": true,
+          "url": "https://www.google.com/sorry/index?continue=https://www.google.de/search%3Fq%3DMasseter%2BBotox%2BFrankfurt%26hl%3Dde%26gl%3Dde%26pws%3D0%26filter%3D0%26sei%3D6qcva52oGoKxqtsPudukeQ&hl=de&q=EgQofJsgGOrPvtkGIjBHm-AIiNQypFRwOIDcvSLQJFmFxuS1MdtLAM77GsvrHdVmgJAgNeS4_dc-jtbzx6syAVJaAUNg2P6x5vqR0dTjAQ",
+          "excerpt": "uber diese seite unsere systeme haben ungewohnlichen datenverkehr aus ihrem computernetzwerk festgestellt. diese seite uberpruft, ob die anfragen wirklich von ihnen und nicht von einem robot gesendet werden. warum? ip-adresse: 40.124.155.32 uhrzeit: 2026-12-26t11:41:30z url: https://www.google.de/search?q=masseter+botox+frankfurt&hl=de&gl=de&pws=0&filter=0&sei=6qcva52ogokxqtspudukeq"
+        },
+        {
+          "keyword": "Masseter Botox Frankfurt",
+          "source": "maps",
+          "position": 16,
+          "status": "ok",
+          "matched_text": "A+ Esthetic / Zentrum für Ästhetik · A+ Esthetic / Zentrum für Ästhetik · 5,0",
+          "results_seen": 34
+        }
+      ]
     }
   ],
   "snapshots": [
@@ -34789,6 +34789,95 @@
             "status": "ok",
             "matched_text": "A+ Esthetic / Zentrum für Ästhetik · A+ Esthetic / Zentrum für Ästhetik · 5,0",
             "results_seen": 33
+          }
+        }
+      ]
+    },
+    {
+      "rank_date": "2026-12-26",
+      "checked_at": "2026-12-26T11:39:41.542Z",
+      "origin": "playwright_incognito_v2",
+      "entries": [
+        {
+          "keyword": "Botox Frankfurt",
+          "source": "maps",
+          "position": 22,
+          "status": "ok",
+          "metadata": {
+            "position": 22,
+            "status": "ok",
+            "matched_text": "A+ Esthetic / Zentrum für Ästhetik · A+ Esthetic / Zentrum für Ästhetik · 5,0",
+            "results_seen": 60
+          }
+        },
+        {
+          "keyword": "Masseter Frankfurt",
+          "source": "maps",
+          "position": 8,
+          "status": "ok",
+          "metadata": {
+            "position": 8,
+            "status": "ok",
+            "matched_text": "A+ Esthetic / Zentrum für Ästhetik · A+ Esthetic / Zentrum für Ästhetik · 5,0",
+            "results_seen": 37
+          }
+        },
+        {
+          "keyword": "Fett weg Spritze Frankfurt",
+          "source": "maps",
+          "position": 13,
+          "status": "ok",
+          "metadata": {
+            "position": 13,
+            "status": "ok",
+            "matched_text": "A+ Esthetic / Zentrum für Ästhetik · A+ Esthetic / Zentrum für Ästhetik · 5,0",
+            "results_seen": 55
+          }
+        },
+        {
+          "keyword": "Haarentfernung Frankfurt",
+          "source": "maps",
+          "position": null,
+          "status": "not_found",
+          "metadata": {
+            "position": null,
+            "status": "not_found",
+            "results_seen": 60
+          }
+        },
+        {
+          "keyword": "Dauerhafte Haarentfernung Frankfurt",
+          "source": "maps",
+          "position": null,
+          "status": "not_found",
+          "metadata": {
+            "position": null,
+            "status": "not_found",
+            "results_seen": 60
+          }
+        },
+        {
+          "keyword": "PRP Behandlung Frankfurt",
+          "source": "maps",
+          "position": 25,
+          "status": "ok",
+          "metadata": {
+            "position": 25,
+            "status": "ok",
+            "matched_text": "A+ Esthetic / Zentrum für Ästhetik · A+ Esthetic / Zentrum für Ästhetik · 5,0",
+            "results_seen": 26
+          }
+        },
+        {
+          "keyword": "Masseter Botox Frankfurt",
+          "source": "maps",
+          "position": 16,
+          "status": "ok",
+          "metadata": {
+            "position": 16,
+            "status": "ok",
+            "matched_text": "A+ Esthetic / Zentrum für Ästhetik · A+ Esthetic / Zentrum für Ästhetik · 5,0",
+            "results_seen": 34
           }
         }
       ]
